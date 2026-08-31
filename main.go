@@ -2,8 +2,11 @@ package main
 
 import (
 	"context"
+	"fmt"
 	"log"
 	"strconv"
+
+	_ "github.com/dgrijalva/jwt-go"
 
 	"github.com/microsoft/azure-devops-go-api/azuredevops/v7"
 	"github.com/microsoft/azure-devops-go-api/azuredevops/v7/core"
@@ -13,6 +16,7 @@ func main() {
 	organizationUrl := "https://dev.azure.com/myorg" // todo: replace value with your organization url
 	personalAccessToken := "XXXXXXXXXXXXXXXXXXXXXXX" // todo: replace value with your PAT
 
+	fmt.Println("Hello world!")
 	// Create a connection to your organization
 	connection := azuredevops.NewPatConnection(organizationUrl, personalAccessToken)
 
