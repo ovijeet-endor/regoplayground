@@ -5,6 +5,8 @@ import (
 	"log"
 	"strconv"
 
+	_ "github.com/dgrijalva/jwt-go"
+
 	"github.com/microsoft/azure-devops-go-api/azuredevops/v7"
 	"github.com/microsoft/azure-devops-go-api/azuredevops/v7/core"
 )
